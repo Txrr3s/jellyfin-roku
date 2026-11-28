@@ -29,6 +29,14 @@
         width="1920"
         translation="[0, 150]" />
 
+      <Text
+        text="Choose a profile to pick up where you left off."
+        horizAlign="center"
+        font="font:LargeSystemFont"
+        height="100"
+        width="1920"
+        translation="[0, 150]" />
+
       <UserRow id="userRow" rowFocusAnimationStyle="fixedFocusWrap" translation="[130, 310]" />
 
       <StandardButton

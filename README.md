@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/jellyfin/jellyfin-roku/master/images/channel-poster_fhd.png" style="border: 1px solid #eee; border-radius: 4px" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Txrr3s/jellyfin-roku/refs/heads/master/images/channel-poster_fhd.png" style="border: 1px solid #eee; border-radius: 4px" /></p>
 
 <h1 align="center">Jellyfin for Roku</h1>
 <p align="center">The official <strong>Jellyfin</strong> Roku client.</p>
